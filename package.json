@@ -5,6 +5,7 @@
   "devDependencies": {
     "drizzle-kit": "0.x",
     "drizzle-orm": "0.x",
-    "postgres": "^4.2.0"
+    "postgres": "^4.2.0",
+    "vitest": "^5.1.2"
   }
 }
